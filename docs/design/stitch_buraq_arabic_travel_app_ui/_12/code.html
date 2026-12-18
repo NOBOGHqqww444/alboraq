@@ -1,0 +1,226 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" class="overflow-x-hidden"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إنشاء حساب جديد — بُراق</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F2942',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E9F1FF',
+        'on-primary-container': '#0F2942',
+        'accent': '#D97706',
+        'on-accent': '#0F2942',
+        'accent-container': '#FEF3C7',
+        'on-accent-container': '#78350F',
+        'secondary': '#0EA5E9',
+        'on-secondary': '#0F2942',
+        'secondary-container': '#E0F2FE',
+        'on-secondary-container': '#0369A1',
+        'surface': '#F8FAFC',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'on-surface': '#0F2942',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#CBD5E1',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '20px',
+        'section': '28px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Tajawal:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[884px] overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <div class="w-full max-w-[390px] mx-auto min-h-[884px] bg-surface flex flex-col justify-between px-page-margin py-gutter-xl overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Section: App Logo, Title & Subtitle -->
+    <header class="pt-gutter-md pb-gutter-lg flex flex-col items-center text-center gap-gutter-md">
+      <div class="w-full flex items-center justify-between">
+        <a href="../auth/Auth.html" aria-label="العودة" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest text-primary shadow-[0_4px_12px_rgba(15,41,66,0.06)]">
+          <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+        </a>
+        <div class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-xs rounded-full bg-primary text-on-primary shadow-sm">
+          <span class="material-symbols-outlined text-[18px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">flight_takeoff</span>
+          <span class="font-headline text-title-md text-on-primary" data-design-text-token="title-md">بُراق</span>
+        </div>
+        <span class="w-10"></span>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+        <h1 class="font-headline text-headline-lg text-primary" data-design-text-token="headline-lg">إنشاء حساب جديد</h1>
+        <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">انضم إلينا وابدأ رحلتك القادمة</p>
+      </div>
+    </header>
+
+    <!-- Sign-Up Form Card -->
+    <main class="flex-1">
+      <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-lg p-gutter-xl shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low flex flex-col gap-gutter-md">
+        <form class="flex flex-col gap-gutter-md" onsubmit="return false;">
+
+          <!-- Full Name -->
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="full-name" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">الاسم الكامل</label>
+            <div class="flex items-center gap-gutter-sm rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm focus-within:border-primary">
+              <span class="material-symbols-outlined text-[19px] text-primary" aria-hidden="true">person</span>
+              <input id="full-name" type="text" placeholder="سارة فهد المنصور" class="w-full bg-transparent border-0 p-0 font-body text-body-md text-on-surface placeholder:text-outline focus:ring-0">
+            </div>
+          </div>
+
+          <!-- Email Address -->
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="email" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">البريد الإلكتروني</label>
+            <div class="flex items-center gap-gutter-sm rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm focus-within:border-primary">
+              <span class="material-symbols-outlined text-[19px] text-primary" aria-hidden="true">mail</span>
+              <input id="email" type="email" placeholder="sara@buraq.travel" dir="ltr" class="w-full text-left bg-transparent border-0 p-0 font-mono text-mono-md text-on-surface placeholder:text-outline focus:ring-0">
+            </div>
+          </div>
+
+          <!-- Phone Number -->
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="phone" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">رقم الهاتف</label>
+            <div class="flex items-center gap-gutter-sm rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm focus-within:border-primary">
+              <span class="material-symbols-outlined text-[19px] text-primary" aria-hidden="true">call</span>
+              <input id="phone" type="tel" placeholder="+966 55 412 8890" dir="ltr" class="w-full text-left bg-transparent border-0 p-0 font-mono text-mono-md text-on-surface tabular-nums placeholder:text-outline focus:ring-0">
+            </div>
+          </div>
+
+          <!-- Password with eye toggle -->
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="password" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">كلمة المرور</label>
+            <div class="flex items-center gap-gutter-sm rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm focus-within:border-primary">
+              <span class="material-symbols-outlined text-[19px] text-primary" aria-hidden="true">lock</span>
+              <input id="password" type="password" placeholder="••••••••" dir="ltr" class="w-full text-left bg-transparent border-0 p-0 font-mono text-mono-md text-on-surface placeholder:text-outline focus:ring-0">
+              <button type="button" data-target="password" aria-label="إظهار كلمة المرور" class="toggle-eye text-outline hover:text-primary shrink-0">
+                <span class="material-symbols-outlined text-[19px]">visibility</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Confirm Password -->
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="confirm-password" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">تأكيد كلمة المرور</label>
+            <div class="flex items-center gap-gutter-sm rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm focus-within:border-primary">
+              <span class="material-symbols-outlined text-[19px] text-primary" aria-hidden="true">lock</span>
+              <input id="confirm-password" type="password" placeholder="••••••••" dir="ltr" class="w-full text-left bg-transparent border-0 p-0 font-mono text-mono-md text-on-surface placeholder:text-outline focus:ring-0">
+              <button type="button" data-target="confirm-password" aria-label="إظهار تأكيد كلمة المرور" class="toggle-eye text-outline hover:text-primary shrink-0">
+                <span class="material-symbols-outlined text-[19px]">visibility</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Primary Full-Width Gold Button -->
+          <div class="pt-gutter-sm">
+            <a href="../home-explore/HomeExplore.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center py-gutter-md px-gutter-xl rounded-md bg-accent text-on-accent font-label text-label-lg shadow-sm hover:opacity-90 active:scale-[0.98] transition-transform duration-state-change">
+              <span data-design-text-token="label-lg">إنشاء الحساب</span>
+            </a>
+          </div>
+
+        </form>
+      </section>
+    </main>
+
+    <!-- Bottom Link -->
+    <footer class="pt-gutter-lg text-center">
+      <a href="../auth/Auth.html" class="inline-flex items-center gap-1 font-body text-body-md text-on-surface-variant hover:text-primary">
+        <span data-design-text-token="body-md">لديك حساب بالفعل؟</span>
+        <span class="font-label text-label-lg text-on-secondary-container" data-design-text-token="label-lg">تسجيل الدخول</span>
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    document.querySelectorAll('.toggle-eye').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const input = document.getElementById(btn.dataset.target);
+        const icon = btn.querySelector('.material-symbols-outlined');
+        if (input.type === 'password') {
+          input.type = 'text';
+          icon.textContent = 'visibility_off';
+        } else {
+          input.type = 'password';
+          icon.textContent = 'visibility';
+        }
+      });
+    });
+  </script>
+
+
+</body></html>

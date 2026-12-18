@@ -1,0 +1,187 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حسابي — بُراق</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F2942',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E9F1FF',
+        'on-primary-container': '#0F2942',
+        'accent': '#D97706',
+        'on-accent': '#0F2942',
+        'accent-container': '#FEF3C7',
+        'on-accent-container': '#78350F',
+        'secondary': '#0EA5E9',
+        'on-secondary': '#0F2942',
+        'secondary-container': '#E0F2FE',
+        'on-secondary-container': '#0369A1',
+        'surface': '#F8FAFC',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'on-surface': '#0F2942',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#CBD5E1',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '20px',
+        'section': '28px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Tajawal:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <div class="w-full max-w-[390px] mx-auto min-h-[884px] bg-surface flex flex-col pb-24 overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Profile Header -->
+    <header class="px-page-margin pt-gutter-xl pb-gutter-lg flex items-center gap-gutter-md">
+      <img src="images/image_1.png" alt="عبدالله المنصور" class="w-16 h-16 rounded-full object-cover border-2 border-accent shadow-sm">
+      <div class="flex flex-col gap-gutter-xs flex-1">
+        <div class="flex items-center justify-between">
+          <h1 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">عبدالله المنصور</h1>
+        </div>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">عضو منذ 2024</p>
+      </div>
+    </header>
+
+    <main class="px-page-margin flex flex-col gap-gutter-lg">
+
+      <!-- Saved Favorites -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">الرحلات المحفوظة</h2>
+          <span class="font-label text-label-md text-on-secondary-container tabular-nums" data-design-text-token="label-md">2 رحلات</span>
+        </div>
+
+        <a href="../trip-details/TripDetails.html" class="bg-surface-container-lowest rounded-lg p-gutter-md shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low flex items-center gap-gutter-md">
+          <img src="images/image_2.png" alt="الطائف — منتجع الهدا" class="w-16 h-16 rounded-md object-cover shrink-0">
+          <div class="flex flex-col gap-0.5 flex-1">
+            <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">الطائف — منتجع الهدا</h3>
+            <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">5 أيام • تبدأ من 6,200 ر.س</span>
+          </div>
+          <span class="material-symbols-outlined text-[20px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+        </a>
+      </section>
+
+      <!-- Settings -->
+      <section class="bg-surface-container-lowest rounded-lg shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low divide-y divide-surface-container-low">
+        <a href="../profile-edit/ProfileEdit.html" class="p-gutter-lg flex items-center justify-between">
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">edit</span>
+            <span class="font-body text-body-lg text-on-surface" data-design-text-token="body-lg">تعديل بيانات الحساب</span>
+          </div>
+          <span class="material-symbols-outlined text-[18px] text-outline" aria-hidden="true">chevron_left</span>
+        </a>
+        <div class="p-gutter-lg flex items-center justify-between">
+          <div class="flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-[20px] text-on-error-container" aria-hidden="true">logout</span>
+            <span class="font-body text-body-lg text-on-error-container" data-design-text-token="body-lg">تسجيل الخروج</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (Shared Shell) -->
+    <nav aria-label="التنقل الرئيسي" class="fixed bottom-0 inset-x-0 z-30 flex justify-center">
+      <div class="w-full max-w-[390px] bg-surface-container-lowest/95 backdrop-blur-md border-t border-surface-container-low px-gutter-lg py-gutter-sm flex items-center justify-around shadow-[0_-4px_20px_rgba(15,41,66,0.05)]">
+        <a href="../home-explore/HomeExplore.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">explore</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">الرئيسية</span>
+        </a>
+        <a href="../trip-details/TripDetails.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">search</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">استكشف</span>
+        </a>
+        <a href="../my-bookings/MyBookings.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">confirmation_number</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">حجوزاتي</span>
+        </a>
+        <a href="../profile/Profile.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-primary">
+          <span class="material-symbols-outlined text-[22px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">person</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">حسابي</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+
+</body></html>

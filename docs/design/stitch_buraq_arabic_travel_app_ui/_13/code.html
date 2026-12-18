@@ -1,0 +1,403 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الرئيسية والاستكشاف — بُراق</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F2942',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E9F1FF',
+        'on-primary-container': '#0F2942',
+        'accent': '#D97706',
+        'on-accent': '#0F2942',
+        'accent-container': '#FEF3C7',
+        'on-accent-container': '#78350F',
+        'secondary': '#0EA5E9',
+        'on-secondary': '#0F2942',
+        'secondary-container': '#E0F2FE',
+        'on-secondary-container': '#0369A1',
+        'surface': '#F8FAFC',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'on-surface': '#0F2942',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#CBD5E1',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '20px',
+        'section': '28px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Tajawal:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Main Mobile Shell -->
+  <div class="w-full max-w-[390px] mx-auto min-h-[884px] bg-surface flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top App Header -->
+    <header class="px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <img src="images/image_1.png" alt="صورة المسافر عبدالله المنصور" class="w-11 h-11 rounded-full object-cover border-2 border-surface-container-lowest shadow-sm">
+        <div class="flex flex-col">
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">مرحباً بك في بُراق</span>
+          <h1 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">عبدالله المنصور</h1>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary">
+          <span class="material-symbols-outlined text-[16px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">flight_takeoff</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">بُراق</span>
+        </div>
+        <button type="button" aria-label="الإشعارات" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest text-primary shadow-[0_4px_12px_rgba(15,41,66,0.06)]">
+          <span class="material-symbols-outlined text-[20px]">notifications</span>
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="إشعار جديد" class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-accent"></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Search Bar & Filter Chips -->
+    <section class="px-page-margin pt-gutter-sm pb-gutter-lg flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">
+        وجهتك الفاخرة القادمة تبدأ هنا
+      </h2>
+
+      <!-- Search Input -->
+      <div class="flex items-center gap-gutter-sm bg-surface-container-lowest rounded-md px-gutter-lg py-gutter-md shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low">
+        <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">search</span>
+        <input type="search" id="trip-search" placeholder="ابحث عن وجهة، فندق، أو رحلة..." aria-label="ابحث عن وجهة، فندق، أو رحلة" class="w-full bg-transparent border-0 p-0 text-body-md font-body text-on-surface placeholder:text-outline focus:ring-0">
+        <button type="button" aria-label="تصفية متقدمة" class="inline-flex items-center justify-center w-8 h-8 rounded-sm bg-secondary-container text-on-secondary-container shrink-0">
+          <span class="material-symbols-outlined text-[18px]">tune</span>
+        </button>
+      </div>
+
+      <!-- Category Filter Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar py-gutter-xs" role="group" aria-label="تصنيفات الرحلات">
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="all" aria-pressed="true" type="button" class="filter-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">الكل</span>
+        </button>
+        <button data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" data-filter="domestic" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">رحلات داخلية</span>
+        </button>
+        <button data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" data-filter="international" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">رحلات خارجية</span>
+        </button>
+        <button data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" data-filter="religious" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">رحلات دينية</span>
+        </button>
+        <button data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" data-filter="family" aria-pressed="false" type="button" class="filter-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-label text-label-md transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">رحلات عائلية</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Featured Horizontal Trip Cards -->
+    <section class="pb-gutter-xl flex flex-col gap-gutter-md">
+      <div class="px-page-margin flex items-center justify-between">
+        <h3 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">رحلات مميزة</h3>
+        <span class="font-label text-label-md text-on-secondary-container" data-design-text-token="label-md">عرض الكل</span>
+      </div>
+
+      <div class="flex items-stretch gap-gutter-lg overflow-x-auto no-scrollbar px-page-margin pb-gutter-sm">
+        <!-- Featured Card 1: AlUla -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="domestic" class="trip-card shrink-0 w-[300px] bg-surface-container-lowest rounded-lg overflow-hidden shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low flex flex-col">
+          <div class="relative h-44 w-full">
+            <img src="images/image_2.png" alt="منتجع الوادي الذهبي في العلا" class="w-full h-full object-cover">
+            <!-- Top Overlay Row: VIP Badge + Glassmorphic Favorite -->
+            <div class="absolute top-3 inset-x-3 flex items-center justify-between">
+              <span data-component-id="badge-vip" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-accent text-on-accent font-label text-label-md shadow-sm">
+                <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">workspace_premium</span>
+                <span data-design-text-token="label-md">مقاعد VIP</span>
+              </span>
+              <button type="button" aria-label="حفظ في المفضلة" aria-pressed="false" class="fav-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/30 backdrop-blur-md border border-white/50 text-on-primary transition-transform duration-state-change active:scale-90">
+                <span class="material-symbols-outlined text-[19px]">favorite</span>
+              </button>
+            </div>
+            <!-- Floating Seat-Availability Badge -->
+            <div class="absolute bottom-3 right-3">
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary/90 backdrop-blur-sm text-on-primary font-label text-label-md tabular-nums">
+                <span class="w-2 h-2 rounded-full bg-secondary"></span>
+                <span data-design-text-token="label-md">متبقي 4 مقاعد</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-md text-on-secondary-container" data-design-text-token="label-md">رحلات داخلية</span>
+                <div class="flex items-center gap-1 text-primary font-label text-label-md tabular-nums">
+                  <span class="material-symbols-outlined text-[16px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span data-design-text-token="label-md">4.9</span>
+                </div>
+              </div>
+              <h4 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">العلا — منتجع الوادي الذهبي</h4>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">4 أيام • 3 ليالٍ • إقامة 5 نجوم</p>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-surface-container-low">
+              <div class="flex flex-col">
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">تبدأ من</span>
+                <span class="font-headline text-title-lg text-primary tabular-nums" data-design-text-token="title-lg">4,850 ر.س</span>
+              </div>
+              <a href="../trip-details/TripDetails.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-md bg-accent text-on-accent font-label text-label-lg hover:opacity-90 active:scale-[0.98] transition-transform duration-state-change">
+                <span data-design-text-token="label-lg">احجز الآن</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Featured Card 2: Istanbul -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="international" class="trip-card shrink-0 w-[300px] bg-surface-container-lowest rounded-lg overflow-hidden shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low flex flex-col">
+          <div class="relative h-44 w-full">
+            <img src="images/image_3.png" alt="منتجع الهدا في الطائف" class="w-full h-full object-cover">
+            <div class="absolute top-3 inset-x-3 flex items-center justify-between">
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md">
+                <span data-design-text-token="label-md">إطلالة جبلية</span>
+              </span>
+              <button type="button" aria-label="حفظ في المفضلة" aria-pressed="false" class="fav-btn inline-flex items-center justify-center w-9 h-9 rounded-full bg-white/30 backdrop-blur-md border border-white/50 text-on-primary transition-transform duration-state-change active:scale-90">
+                <span class="material-symbols-outlined text-[19px]">favorite</span>
+              </button>
+            </div>
+            <div class="absolute bottom-3 right-3">
+              <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary/90 backdrop-blur-sm text-on-primary font-label text-label-md tabular-nums">
+                <span class="w-2 h-2 rounded-full bg-secondary"></span>
+                <span data-design-text-token="label-md">متبقي 6 مقاعد</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-md text-on-secondary-container" data-design-text-token="label-md">رحلات خارجية</span>
+                <div class="flex items-center gap-1 text-primary font-label text-label-md tabular-nums">
+                  <span class="material-symbols-outlined text-[16px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                  <span data-design-text-token="label-md">4.8</span>
+                </div>
+              </div>
+              <h4 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">الطائف — منتجع الهدا</h4>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">5 أيام • 4 ليالٍ • جولات جبلية خاصة</p>
+            </div>
+
+            <div class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-surface-container-low">
+              <div class="flex flex-col">
+                <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">تبدأ من</span>
+                <span class="font-headline text-title-lg text-primary tabular-nums" data-design-text-token="title-lg">6,200 ر.س</span>
+              </div>
+              <a href="../trip-details/TripDetails.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded-md bg-accent text-on-accent font-label text-label-lg hover:opacity-90 active:scale-[0.98] transition-transform duration-state-change">
+                <span data-design-text-token="label-lg">احجز الآن</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Recommended Packages List -->
+    <section class="px-page-margin flex flex-col gap-gutter-md">
+      <h3 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">باقات مختارة لك</h3>
+
+      <div class="flex flex-col gap-gutter-lg">
+        <!-- Package 1: Makkah -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="religious" class="trip-card bg-surface-container-lowest rounded-lg p-gutter-md shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low flex items-center gap-gutter-md">
+          <div class="relative w-28 h-28 rounded-md overflow-hidden shrink-0">
+            <img src="images/image_4.png" alt="إطلالة الحرم المكي" class="w-full h-full object-cover">
+            <button type="button" aria-label="حفظ في المفضلة" aria-pressed="false" class="fav-btn absolute top-2 left-2 inline-flex items-center justify-center w-7 h-7 rounded-full bg-white/30 backdrop-blur-md border border-white/50 text-on-primary">
+              <span class="material-symbols-outlined text-[15px]">favorite</span>
+            </button>
+          </div>
+          <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="px-gutter-sm py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-md" data-design-text-token="label-md">رحلات دينية</span>
+              <span class="font-label text-label-md text-on-secondary-container tabular-nums" data-design-text-token="label-md">3 مقاعد</span>
+            </div>
+            <h4 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">عمرة اليسر — إطلالة الحرم</h4>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">3 ليالٍ • نقل بالباص</p>
+            <div class="flex items-center justify-between pt-gutter-xs">
+              <span class="font-headline text-title-md text-primary tabular-nums" data-design-text-token="title-md">3,900 ر.س</span>
+              <a href="../trip-details/TripDetails.html" class="px-gutter-md py-1.5 rounded-md bg-accent text-on-accent font-label text-label-md">
+                <span data-design-text-token="label-md">احجز الآن</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Package 2: Maldives -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-category="family" class="trip-card bg-surface-container-lowest rounded-lg p-gutter-md shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low flex items-center gap-gutter-md">
+          <div class="relative w-28 h-28 rounded-md overflow-hidden shrink-0">
+            <img src="images/image_5.png" alt="فندق السودة في أبها" class="w-full h-full object-cover">
+            <button type="button" aria-label="حفظ في المفضلة" aria-pressed="false" class="fav-btn absolute top-2 left-2 inline-flex items-center justify-center w-7 h-7 rounded-full bg-white/30 backdrop-blur-md border border-white/50 text-on-primary">
+              <span class="material-symbols-outlined text-[15px]">favorite</span>
+            </button>
+          </div>
+          <div class="flex flex-col gap-gutter-xs flex-1 min-w-0">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="px-gutter-sm py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-label-md" data-design-text-token="label-md">رحلات عائلية</span>
+              <span class="font-label text-label-md text-on-secondary-container tabular-nums" data-design-text-token="label-md">8 مقاعد</span>
+            </div>
+            <h4 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">أبها — فندق السودة</h4>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">5 ليالٍ • نقل بالباص والإفطار</p>
+            <div class="flex items-center justify-between pt-gutter-xs">
+              <span class="font-headline text-title-md text-primary tabular-nums" data-design-text-token="title-md">11,400 ر.س</span>
+              <a href="../trip-details/TripDetails.html" class="px-gutter-md py-1.5 rounded-md bg-accent text-on-accent font-label text-label-md">
+                <span data-design-text-token="label-md">احجز الآن</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="التنقل الرئيسي" class="fixed bottom-0 inset-x-0 z-30 flex justify-center">
+      <div class="w-full max-w-[390px] bg-surface-container-lowest/95 backdrop-blur-md border-t border-surface-container-low px-gutter-lg py-gutter-sm flex items-center justify-around shadow-[0_-4px_20px_rgba(15,41,66,0.05)]">
+        <a href="../home-explore/HomeExplore.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-primary">
+          <span class="material-symbols-outlined text-[22px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">explore</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">الرئيسية</span>
+        </a>
+        <a href="../trip-details/TripDetails.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">search</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">استكشف</span>
+        </a>
+        <a href="../my-bookings/MyBookings.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">confirmation_number</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">حجوزاتي</span>
+        </a>
+        <a href="../profile/Profile.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">حسابي</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    // Filter chips interaction
+    const chips = document.querySelectorAll('.filter-chip');
+    const cards = document.querySelectorAll('.trip-card');
+    chips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const filter = chip.dataset.filter;
+        chips.forEach((c) => {
+          c.setAttribute('aria-pressed', 'false');
+          c.classList.remove('bg-primary', 'text-on-primary');
+          c.classList.add('bg-surface-container-lowest', 'text-on-surface-variant', 'border', 'border-outline-variant');
+        });
+        chip.setAttribute('aria-pressed', 'true');
+        chip.classList.add('bg-primary', 'text-on-primary');
+        chip.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant', 'border', 'border-outline-variant');
+
+        cards.forEach((card) => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.removeAttribute('hidden');
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+      });
+    });
+
+    // Favorite glassmorphic button toggle
+    document.querySelectorAll('.fav-btn').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const pressed = btn.getAttribute('aria-pressed') === 'true';
+        btn.setAttribute('aria-pressed', String(!pressed));
+        const icon = btn.querySelector('.material-symbols-outlined');
+        if (!pressed) {
+          icon.style.fontVariationSettings = "'FILL' 1";
+          btn.classList.add('text-accent');
+          btn.classList.remove('text-on-primary');
+        } else {
+          icon.style.fontVariationSettings = "'FILL' 0";
+          btn.classList.remove('text-accent');
+          btn.classList.add('text-on-primary');
+        }
+      });
+    });
+  </script>
+
+
+</body></html>

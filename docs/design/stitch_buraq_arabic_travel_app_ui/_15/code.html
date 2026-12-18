@@ -1,0 +1,401 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حجوزاتي — بُراق</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F2942',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E9F1FF',
+        'on-primary-container': '#0F2942',
+        'accent': '#D97706',
+        'on-accent': '#0F2942',
+        'accent-container': '#FEF3C7',
+        'on-accent-container': '#78350F',
+        'secondary': '#0EA5E9',
+        'on-secondary': '#0F2942',
+        'secondary-container': '#E0F2FE',
+        'on-secondary-container': '#0369A1',
+        'surface': '#F8FAFC',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'on-surface': '#0F2942',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#CBD5E1',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '20px',
+        'section': '28px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Tajawal:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <div class="w-full max-w-[390px] mx-auto min-h-[884px] bg-surface flex flex-col pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Header -->
+    <header class="px-page-margin pt-gutter-xl pb-gutter-md flex items-center justify-between">
+      <div class="flex flex-col">
+        <h1 class="font-headline text-headline-lg text-primary" data-design-text-token="headline-lg">حجوزاتي</h1>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">تذاكر السفر وحالة طلباتك</p>
+      </div>
+      <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md tabular-nums">
+        <span data-design-text-token="label-md">3 رحلات</span>
+      </span>
+    </header>
+
+    <!-- Status Filter Chips -->
+    <section class="px-page-margin pb-gutter-lg flex items-center gap-gutter-sm overflow-x-auto" role="group" aria-label="تصفية التذاكر">
+      <button type="button" data-status="all" aria-pressed="true" class="booking-filter shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md">
+        <span data-design-text-token="label-md">الكل</span>
+      </button>
+      <button type="button" data-status="confirmed" aria-pressed="false" class="booking-filter shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-label text-label-md">
+        <span data-design-text-token="label-md">مؤكد</span>
+      </button>
+      <button type="button" data-status="pending" aria-pressed="false" class="booking-filter shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-label text-label-md">
+        <span data-design-text-token="label-md">قيد المراجعة</span>
+      </button>
+      <button type="button" data-status="rejected" aria-pressed="false" class="booking-filter shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-label text-label-md">
+        <span data-design-text-token="label-md">مرفوض</span>
+      </button>
+      <button type="button" data-status="cancelled" aria-pressed="false" class="booking-filter shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-label text-label-md">
+        <span data-design-text-token="label-md">ملغي</span>
+      </button>
+    </section>
+
+    <!-- Boarding-Pass Ticket Cards -->
+    <main class="px-page-margin flex flex-col gap-gutter-lg">
+
+      <!-- Ticket 1: Confirmed (مؤكد) -->
+      <article data-status="confirmed" class="ticket-card bg-surface-container-lowest rounded-lg shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low overflow-hidden">
+        <!-- Upper Boarding Pass Section -->
+        <div class="p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">#BRQ-8492</span>
+            <span data-component-id="badge-confirmed" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="label-md">مؤكد</span>
+            </span>
+          </div>
+
+          <!-- Route Graphic -->
+          <div class="flex items-center justify-between gap-gutter-md py-gutter-xs">
+            <div class="flex flex-col">
+              <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">الرياض</span>
+            </div>
+            <div class="flex-1 flex items-center gap-gutter-xs">
+              <span class="w-2 h-2 rounded-full bg-secondary"></span>
+              <div class="flex-1 border-t border-dashed border-outline-variant"></div>
+              <span class="material-symbols-outlined text-[20px] text-accent" aria-hidden="true">directions_bus</span>
+              <div class="flex-1 border-t border-dashed border-outline-variant"></div>
+              <span class="w-2 h-2 rounded-full bg-primary"></span>
+            </div>
+            <div class="flex flex-col text-left">
+              <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">العلا</span>
+            </div>
+          </div>
+
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">العلا — منتجع الوادي الذهبي</h2>
+        </div>
+
+        <!-- Perforated Dashed Divider with Ticket Notches -->
+        <div class="relative flex items-center">
+          <span class="w-4 h-8 bg-surface rounded-l-full -mr-2 border-l border-surface-container-low"></span>
+          <div class="flex-1 border-t-2 border-dashed border-outline-variant mx-2"></div>
+          <span class="w-4 h-8 bg-surface rounded-r-full -ml-2 border-r border-surface-container-low"></span>
+        </div>
+
+        <!-- Lower Boarding Pass Section -->
+        <div class="p-gutter-lg pt-gutter-md flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <div class="flex flex-col">
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">التاريخ</span>
+              <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">18 يناير 2027</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">المقعد</span>
+              <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">04A • VIP</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">الانطلاق</span>
+              <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">09:30 ص</span>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-md pt-gutter-sm border-t border-surface-container-low">
+            <div class="flex items-center gap-gutter-xs text-primary">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">qr_code_2</span>
+              <span class="font-mono text-mono-md text-on-surface-variant" data-design-text-token="mono-md">BURAQ-VIP-04A</span>
+            </div>
+            <a href="../trip-details/TripDetails.html" class="px-gutter-md py-gutter-xs rounded-md bg-primary text-on-primary font-label text-label-md">
+              <span data-design-text-token="label-md">عرض التذكرة</span>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Ticket 2: Pending (قيد المراجعة) -->
+      <article data-status="pending" class="ticket-card bg-surface-container-lowest rounded-lg shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low overflow-hidden">
+        <div class="p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">#BRQ-9104</span>
+            <span data-component-id="badge-pending" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">schedule</span>
+              <span data-design-text-token="label-md">قيد المراجعة</span>
+            </span>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-md py-gutter-xs">
+            <div class="flex flex-col">
+              <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">الرياض</span>
+            </div>
+            <div class="flex-1 flex items-center gap-gutter-xs">
+              <span class="w-2 h-2 rounded-full bg-secondary"></span>
+              <div class="flex-1 border-t border-dashed border-outline-variant"></div>
+              <span class="material-symbols-outlined text-[20px] text-accent" aria-hidden="true">directions_bus</span>
+              <div class="flex-1 border-t border-dashed border-outline-variant"></div>
+              <span class="w-2 h-2 rounded-full bg-primary"></span>
+            </div>
+            <div class="flex flex-col text-left">
+              <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">الطائف</span>
+            </div>
+          </div>
+
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">الطائف — منتجع الهدا</h2>
+        </div>
+
+        <div class="relative flex items-center">
+          <span class="w-4 h-8 bg-surface rounded-l-full -mr-2 border-l border-surface-container-low"></span>
+          <div class="flex-1 border-t-2 border-dashed border-outline-variant mx-2"></div>
+          <span class="w-4 h-8 bg-surface rounded-r-full -ml-2 border-r border-surface-container-low"></span>
+        </div>
+
+        <div class="p-gutter-lg pt-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col">
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">موعد السفر</span>
+            <span class="font-label text-label-md text-primary tabular-nums" data-design-text-token="label-md">02 فبراير 2027</span>
+          </div>
+          <span class="font-body text-body-sm text-on-warning-container" data-design-text-token="body-sm">مقاعدك محجوزة 24 ساعة من وقت الطلب</span>
+        </div>
+      </article>
+
+      <!-- Ticket 3: Rejected (مرفوض) -->
+      <article data-status="rejected" class="ticket-card bg-surface-container-lowest rounded-lg shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low overflow-hidden">
+        <div class="p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">#BRQ-7731</span>
+            <span data-component-id="badge-rejected" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-error-container text-on-error-container font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">cancel</span>
+              <span data-design-text-token="label-md">مرفوض</span>
+            </span>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-md py-gutter-xs">
+            <div class="flex flex-col">
+              <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">جدة</span>
+            </div>
+            <div class="flex-1 flex items-center gap-gutter-xs">
+              <span class="w-2 h-2 rounded-full bg-outline"></span>
+              <div class="flex-1 border-t border-dashed border-outline-variant"></div>
+              <span class="material-symbols-outlined text-[20px] text-outline" aria-hidden="true">directions_bus</span>
+              <div class="flex-1 border-t border-dashed border-outline-variant"></div>
+              <span class="w-2 h-2 rounded-full bg-outline"></span>
+            </div>
+            <div class="flex flex-col text-left">
+              <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">أبها</span>
+            </div>
+          </div>
+
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">أبها — فندق السودة</h2>
+        </div>
+
+        <div class="relative flex items-center">
+          <span class="w-4 h-8 bg-surface rounded-l-full -mr-2 border-l border-surface-container-low"></span>
+          <div class="flex-1 border-t-2 border-dashed border-outline-variant mx-2"></div>
+          <span class="w-4 h-8 bg-surface rounded-r-full -ml-2 border-r border-surface-container-low"></span>
+        </div>
+
+        <div class="p-gutter-lg pt-gutter-md flex items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-sm text-on-error-container" data-design-text-token="body-sm">صلاحية الجواز أقل من 6 أشهر</span>
+          <a href="../home-explore/HomeExplore.html" class="px-gutter-md py-gutter-xs rounded-md bg-accent text-on-accent font-label text-label-md shrink-0">
+            <span data-design-text-token="label-md">إعادة الحجز</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Ticket 4: Cancelled (ملغي) -->
+      <article data-status="cancelled" class="ticket-card bg-surface-container-lowest rounded-lg shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low overflow-hidden">
+        <div class="p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">#BRQ-6520</span>
+            <span data-component-id="badge-cancelled" data-component-type="badge" data-component-variant="neutral" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container text-on-surface-variant font-label text-label-md">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">block</span>
+              <span data-design-text-token="label-md">ملغي</span>
+            </span>
+          </div>
+
+          <div class="flex items-center justify-between gap-gutter-md py-gutter-xs">
+            <div class="flex flex-col">
+              <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">جدة</span>
+            </div>
+            <div class="flex-1 flex items-center gap-gutter-xs">
+              <span class="w-2 h-2 rounded-full bg-outline"></span>
+              <div class="flex-1 border-t border-dashed border-outline-variant"></div>
+              <span class="material-symbols-outlined text-[20px] text-outline" aria-hidden="true">directions_bus</span>
+              <div class="flex-1 border-t border-dashed border-outline-variant"></div>
+              <span class="w-2 h-2 rounded-full bg-outline"></span>
+            </div>
+            <div class="flex flex-col text-left">
+              <span class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">أبها</span>
+            </div>
+          </div>
+
+          <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">العلا — منتجع الوادي الذهبي</h2>
+        </div>
+
+        <div class="relative flex items-center">
+          <span class="w-4 h-8 bg-surface rounded-l-full -mr-2 border-l border-surface-container-low"></span>
+          <div class="flex-1 border-t-2 border-dashed border-outline-variant mx-2"></div>
+          <span class="w-4 h-8 bg-surface rounded-r-full -ml-2 border-r border-surface-container-low"></span>
+        </div>
+
+        <div class="p-gutter-lg pt-gutter-md flex items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">ألغيته وهو قيد المراجعة</span>
+          <a href="../home-explore/HomeExplore.html" class="px-gutter-md py-gutter-xs rounded-md bg-accent text-on-accent font-label text-label-md shrink-0">
+            <span data-design-text-token="label-md">إعادة الحجز</span>
+          </a>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- Bottom Navigation Bar (Shared Shell) -->
+    <nav aria-label="التنقل الرئيسي" class="fixed bottom-0 inset-x-0 z-30 flex justify-center">
+      <div class="w-full max-w-[390px] bg-surface-container-lowest/95 backdrop-blur-md border-t border-surface-container-low px-gutter-lg py-gutter-sm flex items-center justify-around shadow-[0_-4px_20px_rgba(15,41,66,0.05)]">
+        <a href="../home-explore/HomeExplore.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">explore</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">الرئيسية</span>
+        </a>
+        <a href="../trip-details/TripDetails.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">search</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">استكشف</span>
+        </a>
+        <a href="../my-bookings/MyBookings.html" aria-current="page" class="flex flex-col items-center gap-0.5 text-primary">
+          <span class="material-symbols-outlined text-[22px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">confirmation_number</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">حجوزاتي</span>
+        </a>
+        <a href="../profile/Profile.html" class="flex flex-col items-center gap-0.5 text-on-surface-variant hover:text-primary">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">حسابي</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    const filters = document.querySelectorAll('.booking-filter');
+    const tickets = document.querySelectorAll('.ticket-card');
+    filters.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const status = btn.dataset.status;
+        filters.forEach((b) => {
+          b.setAttribute('aria-pressed', 'false');
+          b.classList.remove('bg-primary', 'text-on-primary');
+          b.classList.add('bg-surface-container-lowest', 'text-on-surface-variant', 'border', 'border-outline-variant');
+        });
+        btn.setAttribute('aria-pressed', 'true');
+        btn.classList.add('bg-primary', 'text-on-primary');
+        btn.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant', 'border', 'border-outline-variant');
+
+        tickets.forEach((t) => {
+          if (status === 'all' || t.dataset.status === status) {
+            t.removeAttribute('hidden');
+          } else {
+            t.setAttribute('hidden', '');
+          }
+        });
+      });
+    });
+  </script>
+
+
+</body></html>

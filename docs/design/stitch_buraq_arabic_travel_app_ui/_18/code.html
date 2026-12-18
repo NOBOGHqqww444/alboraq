@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تفاصيل الرحلة — بُراق</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F2942',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E9F1FF',
+        'on-primary-container': '#0F2942',
+        'accent': '#D97706',
+        'on-accent': '#0F2942',
+        'accent-container': '#FEF3C7',
+        'on-accent-container': '#78350F',
+        'secondary': '#0EA5E9',
+        'on-secondary': '#0F2942',
+        'secondary-container': '#E0F2FE',
+        'on-secondary-container': '#0369A1',
+        'surface': '#F8FAFC',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'on-surface': '#0F2942',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#CBD5E1',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '20px',
+        'section': '28px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Tajawal:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <div class="w-full max-w-[390px] mx-auto min-h-[884px] bg-surface flex flex-col pb-28 overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Full-Bleed Top Image Gallery -->
+    <header class="relative w-full h-72 bg-primary">
+      <img id="hero-gallery-img" src="images/image_1.png" alt="منتجع الوادي الذهبي في العلا" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-primary/30"></div>
+
+      <!-- Contextual Top Bar -->
+      <div class="absolute top-4 inset-x-4 flex items-center justify-between">
+        <a href="../home-explore/HomeExplore.html" aria-label="العودة إلى الرئيسية" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/25 backdrop-blur-md border border-white/40 text-on-primary">
+          <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+        </a>
+        <div class="flex items-center gap-gutter-sm">
+          <button type="button" aria-label="مشاركة الرحلة" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/25 backdrop-blur-md border border-white/40 text-on-primary">
+            <span class="material-symbols-outlined text-[20px]">share</span>
+          </button>
+          <button type="button" aria-label="حفظ في المفضلة" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/25 backdrop-blur-md border border-white/40 text-on-primary">
+            <span class="material-symbols-outlined text-[20px]">favorite</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Gallery Thumbnails -->
+      <div class="absolute bottom-14 left-4 flex items-center gap-gutter-xs">
+        <button type="button" data-img="../../images/alula_desert_resort.jpg" aria-label="صورة المنتجع الخارجية" class="gallery-thumb w-12 h-9 rounded-sm overflow-hidden border-2 border-accent shadow-sm">
+          <img src="images/image_1.png" alt class="w-full h-full object-cover">
+        </button>
+        <button type="button" data-img="../../images/alula_gallery_interior.jpg" aria-label="صورة الجناح الداخلي" class="gallery-thumb w-12 h-9 rounded-sm overflow-hidden border border-white/60 shadow-sm opacity-85 hover:opacity-100">
+          <img src="images/image_2.png" alt class="w-full h-full object-cover">
+        </button>
+      </div>
+    </header>
+
+    <!-- Floating Price & Summary Card -->
+    <section class="px-page-margin -mt-10 relative z-10">
+      <div data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_12px_32px_-4px_rgba(15,41,66,0.10)] border border-surface-container-low flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span data-component-id="badge-vip" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-accent text-on-accent font-label text-label-md">
+            <span class="material-symbols-outlined text-[14px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">workspace_premium</span>
+            <span data-design-text-token="label-md">مقاعد VIP متاحة</span>
+          </span>
+        </div>
+
+        <h1 class="font-headline text-headline-md text-primary" data-design-text-token="headline-md">العلا — منتجع الوادي الذهبي</h1>
+
+        <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs border-t border-surface-container-low">
+          <div class="flex items-center gap-gutter-xs text-on-surface-variant font-body text-body-sm">
+            <span class="material-symbols-outlined text-[16px] text-secondary" aria-hidden="true">location_on</span>
+            <span data-design-text-token="body-sm">العلا • 4 أيام / 3 ليالٍ</span>
+          </div>
+          <div class="flex items-baseline gap-1">
+            <span id="floating-price" class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">4,850 ر.س</span>
+            <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">/ شخص</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabbed Layout -->
+    <main class="px-page-margin pt-gutter-xl flex-1 w-full min-w-0">
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full min-w-0 flex flex-col gap-gutter-lg">
+        <div role="tablist" aria-label="تفاصيل باقة العلا" class="flex items-center gap-gutter-xs p-gutter-xs rounded-md bg-surface-container-low overflow-x-auto no-scrollbar">
+          <button role="tab" id="tab-overview" aria-selected="true" aria-controls="panel-overview" tabindex="0" class="detail-tab shrink-0 px-gutter-md py-gutter-sm rounded-sm bg-surface-container-lowest text-primary shadow-sm font-label text-label-md whitespace-nowrap">
+            <span data-design-text-token="label-md">نظرة عامة</span>
+          </button>
+          <button role="tab" id="tab-timeline" aria-selected="false" aria-controls="panel-timeline" tabindex="-1" class="detail-tab shrink-0 px-gutter-md py-gutter-sm rounded-sm text-on-surface-variant font-label text-label-md whitespace-nowrap">
+            <span data-design-text-token="label-md">البرنامج اليومي</span>
+          </button>
+          <button role="tab" id="tab-hotels" aria-selected="false" aria-controls="panel-hotels" tabindex="-1" class="detail-tab shrink-0 px-gutter-md py-gutter-sm rounded-sm text-on-surface-variant font-label text-label-md whitespace-nowrap">
+            <span data-design-text-token="label-md">الفنادق</span>
+          </button>
+          <button role="tab" id="tab-pricing" aria-selected="false" aria-controls="panel-pricing" tabindex="-1" class="detail-tab shrink-0 px-gutter-md py-gutter-sm rounded-sm text-on-surface-variant font-label text-label-md whitespace-nowrap">
+            <span data-design-text-token="label-md">الأسعار</span>
+          </button>
+        </div>
+
+        <!-- Panel 1: نظرة عامة -->
+        <div role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0" class="detail-panel flex flex-col gap-gutter-lg">
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            رحلة استثنائية إلى قلب الصحراء السعودية الساحرة في العلا، تجمع بين الإقامة الفاخرة وسط التكوينات الصخرية التاريخية، والرحلات الاستكشافية الخاصة إلى مدائن صالح وجبل الفيل.
+          </p>
+
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-md border border-surface-container-low flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-secondary" aria-hidden="true">directions_bus</span>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">نقل بالباص</span>
+            </div>
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-md border border-surface-container-low flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-accent" aria-hidden="true">hotel_class</span>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">منتجع 5 نجوم</span>
+            </div>
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-md border border-surface-container-low flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-secondary" aria-hidden="true">directions_car</span>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">استقبال خاص</span>
+            </div>
+            <div class="bg-surface-container-lowest rounded-lg p-gutter-md border border-surface-container-low flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-accent" aria-hidden="true">restaurant</span>
+              <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">إفطار وعشاء</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: البرنامج اليومي كـ Timeline -->
+        <div role="tabpanel" id="panel-timeline" aria-labelledby="tab-timeline" tabindex="0" hidden class="detail-panel flex flex-col gap-gutter-md">
+          <div class="relative pr-6 border-r-2 border-secondary-container flex flex-col gap-gutter-lg">
+            <!-- Day 1 -->
+            <div class="relative bg-surface-container-lowest rounded-lg p-gutter-md border border-surface-container-low">
+              <span class="absolute -right-[31px] top-4 w-3.5 h-3.5 rounded-full bg-accent border-2 border-surface"></span>
+              <span class="font-label text-label-md text-on-secondary-container" data-design-text-token="label-md">اليوم الأول • الوصول</span>
+              <h3 class="font-title text-title-md text-primary mt-0.5" data-design-text-token="title-md">الاستقبال في مطار العلا والتوجه للمنتجع</h3>
+              <p class="font-body text-body-sm text-on-surface-variant mt-1" data-design-text-token="body-sm">تسجيل الدخول في الجناح الصحراوي، يليه عشاء ترحيبي تحت النجوم.</p>
+            </div>
+            <!-- Day 2 -->
+            <div class="relative bg-surface-container-lowest rounded-lg p-gutter-md border border-surface-container-low">
+              <span class="absolute -right-[31px] top-4 w-3.5 h-3.5 rounded-full bg-primary border-2 border-surface"></span>
+              <span class="font-label text-label-md text-on-secondary-container" data-design-text-token="label-md">اليوم الثاني • التراث</span>
+              <h3 class="font-title text-title-md text-primary mt-0.5" data-design-text-token="title-md">جولة خاصة في الحِجر وجبل الفيل</h3>
+              <p class="font-body text-body-sm text-on-surface-variant mt-1" data-design-text-token="body-sm">استكشاف مواقع التراث العالمي مع مرشد معتمد، ثم جلسة غروب عند جبل الفيل.</p>
+            </div>
+            <!-- Day 3 -->
+            <div class="relative bg-surface-container-lowest rounded-lg p-gutter-md border border-surface-container-low">
+              <span class="absolute -right-[31px] top-4 w-3.5 h-3.5 rounded-full bg-secondary border-2 border-surface"></span>
+              <span class="font-label text-label-md text-on-secondary-container" data-design-text-token="label-md">اليوم الثالث • الاستجمام</span>
+              <h3 class="font-title text-title-md text-primary mt-0.5" data-design-text-token="title-md">البلدة القديمة وتجربة السبا</h3>
+              <p class="font-body text-body-sm text-on-surface-variant mt-1" data-design-text-token="body-sm">تسوق في البلدة القديمة وزيارة قاعة مرايا، ثم جلسة استرخاء مسائية.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 3: الفنادق بتقييم النجوم -->
+        <div role="tabpanel" id="panel-hotels" aria-labelledby="tab-hotels" tabindex="0" hidden class="detail-panel flex flex-col gap-gutter-md">
+          <article class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-surface-container-low shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">منتجع هابيتاس العلا</h3>
+              <div class="flex items-center gap-0.5 text-accent" aria-label="5 نجوم">
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">وادي عشار • فيلات بانورامية مطلة على الجبال مع مسبح لا متناهي.</p>
+          </article>
+
+          <article class="bg-surface-container-lowest rounded-lg p-gutter-lg border border-surface-container-low shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <h3 class="font-title text-title-md text-primary" data-design-text-token="title-md">فندق دار طنطورة التراثي</h3>
+              <div class="flex items-center gap-0.5 text-accent" aria-label="5 نجوم">
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+                <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </div>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">البلدة القديمة • أجنحة طينية مرممة بأرقى معايير الضيافة.</p>
+          </article>
+        </div>
+
+        <!-- Panel 4: الأسعار حسب نوع الغرفة -->
+        <div role="tabpanel" id="panel-pricing" aria-labelledby="tab-pricing" tabindex="0" hidden class="detail-panel flex flex-col gap-gutter-md">
+          <button type="button" data-price="4,850 ر.س" class="room-option text-right bg-surface-container-lowest rounded-lg p-gutter-lg border-2 border-primary flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-title text-title-md text-primary" data-design-text-token="title-md">غرفة مزدوجة</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">لشخصين • شاملة الإفطار</span>
+            </div>
+            <span class="font-headline text-title-md text-primary tabular-nums" data-design-text-token="title-md">4,850 ر.س</span>
+          </button>
+
+          <button type="button" data-price="5,600 ر.س" class="room-option text-right bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-title text-title-md text-primary" data-design-text-token="title-md">غرفة مفردة</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">إقامة فردية خاصة</span>
+            </div>
+            <span class="font-headline text-title-md text-primary tabular-nums" data-design-text-token="title-md">5,600 ر.س</span>
+          </button>
+
+          <button type="button" data-price="7,200 ر.س" class="room-option text-right bg-surface-container-lowest rounded-lg p-gutter-lg border border-outline-variant flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-0.5">
+              <span class="font-title text-title-md text-primary" data-design-text-token="title-md">جناح ملكي مطل على الوادي</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">مسبح خاص • ضيافة VIP</span>
+            </div>
+            <span class="font-headline text-title-md text-primary tabular-nums" data-design-text-token="title-md">7,200 ر.س</span>
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <!-- Sticky Bottom Booking Bar -->
+    <div class="fixed bottom-0 inset-x-0 z-30 flex justify-center">
+      <div class="w-full max-w-[390px] bg-surface-container-lowest/95 backdrop-blur-md border-t border-surface-container-low px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg shadow-[0_-4px_20px_rgba(15,41,66,0.06)]">
+        <div class="flex flex-col">
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">الإجمالي للشخص</span>
+          <span id="sticky-price" class="font-headline text-headline-md text-primary tabular-nums" data-design-text-token="headline-md">4,850 ر.س</span>
+        </div>
+        <a href="../booking-checkout/BookingCheckout.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="flex-1 inline-flex items-center justify-center gap-gutter-sm py-gutter-md px-gutter-xl rounded-md bg-accent text-on-accent font-label text-label-lg shadow-sm hover:opacity-90 active:scale-[0.98] transition-transform duration-state-change">
+          <span data-design-text-token="label-lg">احجز الآن</span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    // Gallery thumbnail switcher
+    const heroImg = document.getElementById('hero-gallery-img');
+    document.querySelectorAll('.gallery-thumb').forEach((thumb) => {
+      thumb.addEventListener('click', () => {
+        heroImg.src = thumb.dataset.img;
+        document.querySelectorAll('.gallery-thumb').forEach((t) => {
+          t.classList.remove('border-2', 'border-accent');
+          t.classList.add('border', 'border-white/60', 'opacity-85');
+        });
+        thumb.classList.add('border-2', 'border-accent');
+        thumb.classList.remove('border', 'border-white/60', 'opacity-85');
+      });
+    });
+
+    // Tabs interaction
+    const tabs = document.querySelectorAll('.detail-tab');
+    const panels = document.querySelectorAll('.detail-panel');
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const targetId = tab.getAttribute('aria-controls');
+        tabs.forEach((t) => {
+          t.setAttribute('aria-selected', 'false');
+          t.setAttribute('tabindex', '-1');
+          t.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+          t.classList.add('text-on-surface-variant');
+        });
+        tab.setAttribute('aria-selected', 'true');
+        tab.setAttribute('tabindex', '0');
+        tab.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm');
+        tab.classList.remove('text-on-surface-variant');
+
+        panels.forEach((p) => {
+          if (p.id === targetId) p.removeAttribute('hidden');
+          else p.setAttribute('hidden', '');
+        });
+      });
+    });
+
+    // Room pricing selector
+    const floatingPrice = document.getElementById('floating-price');
+    const stickyPrice = document.getElementById('sticky-price');
+    document.querySelectorAll('.room-option').forEach((opt) => {
+      opt.addEventListener('click', () => {
+        document.querySelectorAll('.room-option').forEach((o) => {
+          o.classList.remove('border-2', 'border-primary');
+          o.classList.add('border', 'border-outline-variant');
+        });
+        opt.classList.add('border-2', 'border-primary');
+        opt.classList.remove('border', 'border-outline-variant');
+        floatingPrice.textContent = opt.dataset.price;
+        stickyPrice.textContent = opt.dataset.price;
+      });
+    });
+  </script>
+
+
+</body></html>

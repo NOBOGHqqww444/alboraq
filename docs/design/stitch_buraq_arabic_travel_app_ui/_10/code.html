@@ -1,0 +1,232 @@
+<!DOCTYPE html><html lang="ar" dir="rtl" class="overflow-x-hidden"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بوابة الموظفين والإدارة — بُراق</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F2942',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E9F1FF',
+        'on-primary-container': '#0F2942',
+        'accent': '#D97706',
+        'on-accent': '#0F2942',
+        'accent-container': '#FEF3C7',
+        'on-accent-container': '#78350F',
+        'secondary': '#0EA5E9',
+        'on-secondary': '#0F2942',
+        'secondary-container': '#E0F2FE',
+        'on-secondary-container': '#0369A1',
+        'surface': '#F8FAFC',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'on-surface': '#0F2942',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#CBD5E1',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '20px',
+        'section': '28px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Tajawal:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[884px] overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <div class="w-full max-w-[390px] mx-auto min-h-[884px] bg-surface flex flex-col justify-between overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Deep Navy Blue Header -->
+    <div>
+      <header class="bg-primary text-on-primary px-page-margin pt-gutter-xl pb-section rounded-b-xl relative overflow-hidden">
+        <!-- Subtle top bar -->
+        <div class="flex items-center justify-between pb-gutter-lg relative z-10">
+          <a href="../splash/Splash.html" aria-label="العودة" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest/10 text-on-primary hover:bg-surface-container-lowest/20 transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+          </a>
+          <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest/10 border border-on-primary/15">
+            <span class="material-symbols-outlined text-[17px] text-accent" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">flight_takeoff</span>
+            <span class="font-headline text-label-lg text-on-primary" data-design-text-token="label-lg">بُراق</span>
+          </div>
+          <span class="w-10"></span>
+        </div>
+
+        <!-- Portal Title & Security Icon -->
+        <div class="flex flex-col items-center text-center gap-gutter-sm relative z-10 pb-gutter-md">
+          <div class="w-14 h-14 rounded-lg bg-surface-container-lowest/10 border border-on-primary/15 flex items-center justify-center text-accent mb-gutter-xs">
+            <span class="material-symbols-outlined text-[30px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified_user</span>
+          </div>
+          <h1 class="font-headline text-headline-lg text-on-primary text-balance" data-design-text-token="headline-lg">بوابة الموظفين والإدارة</h1>
+          <p class="font-body text-body-md text-on-primary/80 text-pretty max-w-[290px]" data-design-text-token="body-md">تسجيل الدخول للوصول إلى لوحة التحكم وإدارة الحجوزات</p>
+        </div>
+      </header>
+
+      <!-- Clean Off-White Card Container -->
+      <main class="px-page-margin -mt-gutter-lg relative z-20">
+        <section data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-lowest rounded-lg p-gutter-xl shadow-[0_8px_24px_-4px_rgba(15,41,66,0.08)] border border-surface-container-low flex flex-col gap-gutter-lg">
+          <!-- Login Form -->
+          <form class="flex flex-col gap-gutter-md" onsubmit="return false;">
+
+            <!-- Work Email -->
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="work-email" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">البريد الوظيفي</label>
+              <div class="flex items-center gap-gutter-sm rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm focus-within:border-primary">
+                <span class="material-symbols-outlined text-[19px] text-primary" aria-hidden="true">mail</span>
+                <input id="work-email" type="email" placeholder="khaled.harbi@buraq.travel" dir="ltr" class="w-full text-left bg-transparent border-0 p-0 font-mono text-mono-md text-on-surface placeholder:text-outline focus:ring-0">
+              </div>
+            </div>
+
+            <!-- Password + Forgot Password -->
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <label for="staff-password" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">كلمة المرور</label>
+                <a href="#" class="font-label text-label-md text-on-secondary-container hover:underline" data-design-text-token="label-md">نسيت كلمة المرور؟</a>
+              </div>
+              <div class="flex items-center gap-gutter-sm rounded-md border border-outline-variant bg-surface px-gutter-md py-gutter-sm focus-within:border-primary">
+                <span class="material-symbols-outlined text-[19px] text-primary" aria-hidden="true">lock</span>
+                <input id="staff-password" type="password" placeholder="••••••••" dir="ltr" class="w-full text-left bg-transparent border-0 p-0 font-mono text-mono-md text-on-surface placeholder:text-outline focus:ring-0">
+                <button type="button" id="toggle-password" aria-label="إظهار كلمة المرور" class="text-outline hover:text-primary shrink-0">
+                  <span class="material-symbols-outlined text-[19px]">visibility</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Primary Deep Navy Blue Button with Gold Text -->
+            <div class="pt-gutter-sm">
+              <a id="portal-login-btn" href="../staff-dashboard/StaffDashboard.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-md px-gutter-xl rounded-md bg-primary text-accent font-label text-label-lg shadow-sm hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">login</span>
+                <span data-design-text-token="label-lg">تسجيل الدخول للوحة التحكم</span>
+              </a>
+            </div>
+
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <!-- Bottom Button: Return to Customer Interface -->
+    <footer class="px-page-margin py-gutter-xl">
+      <a href="../home-explore/HomeExplore.html" class="w-full inline-flex items-center justify-center gap-gutter-sm py-gutter-md px-gutter-lg rounded-md border border-outline-variant bg-surface-container-lowest text-primary font-label text-label-lg hover:bg-surface-container-low transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[19px] text-primary" aria-hidden="true">storefront</span>
+        <span data-design-text-token="label-lg">العودة لواجهة العملاء</span>
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    const roleTabs = document.querySelectorAll('.role-tab');
+    const loginBtn = document.getElementById('portal-login-btn');
+    const emailInput = document.getElementById('work-email');
+
+    roleTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        roleTabs.forEach((t) => {
+          t.setAttribute('aria-selected', 'false');
+          t.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+          t.classList.add('text-on-surface-variant');
+        });
+        tab.setAttribute('aria-selected', 'true');
+        tab.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+        tab.classList.remove('text-on-surface-variant');
+
+        if (tab.dataset.role === 'admin') {
+          loginBtn.setAttribute('href', '../admin-all-bookings/AdminAllBookings.html');
+          emailInput.placeholder = 'admin@buraq.travel';
+        } else {
+          loginBtn.setAttribute('href', '../staff-dashboard/StaffDashboard.html');
+          emailInput.placeholder = 'khaled.harbi@buraq.travel';
+        }
+      });
+    });
+
+    const toggleBtn = document.getElementById('toggle-password');
+    const passwordInput = document.getElementById('staff-password');
+    toggleBtn.addEventListener('click', () => {
+      const icon = toggleBtn.querySelector('.material-symbols-outlined');
+      if (passwordInput.type === 'password') {
+        passwordInput.type = 'text';
+        icon.textContent = 'visibility_off';
+      } else {
+        passwordInput.type = 'password';
+        icon.textContent = 'visibility';
+      }
+    });
+  </script>
+
+
+</body></html>
