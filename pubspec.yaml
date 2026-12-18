@@ -40,6 +40,9 @@ dependencies:
   supabase_flutter: ^2.18.5
   google_fonts: ^9.0.0
   flutter_dotenv: ^6.0.2
+  intl: ^0.20.3
+  flutter_localizations:
+    sdk: flutter
 
 dev_dependencies:
   flutter_test:
