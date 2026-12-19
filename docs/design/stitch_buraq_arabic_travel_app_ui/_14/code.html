@@ -1,0 +1,317 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إدارة المستخدمين والموظفين — بُراق</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#0F2942',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#E9F1FF',
+        'on-primary-container': '#0F2942',
+        'accent': '#D97706',
+        'on-accent': '#0F2942',
+        'accent-container': '#FEF3C7',
+        'on-accent-container': '#78350F',
+        'secondary': '#0EA5E9',
+        'on-secondary': '#0F2942',
+        'secondary-container': '#E0F2FE',
+        'on-secondary-container': '#0369A1',
+        'surface': '#F8FAFC',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'on-surface': '#0F2942',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#CBD5E1',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-container': '#D1FAE5',
+        'on-success-container': '#065F46',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'page-margin': '20px',
+        'section': '28px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Tajawal"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;family=Tajawal:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[884px] flex flex-col overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <div class="w-full max-w-[390px] mx-auto min-h-[884px] bg-surface flex flex-col pb-gutter-xl overflow-x-hidden" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="px-page-margin pt-gutter-xl pb-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../staff-dashboard/StaffDashboard.html" aria-label="العودة إلى لوحة التحكم" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest text-primary shadow-[0_4px_12px_rgba(15,41,66,0.06)] shrink-0">
+            <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+          </a>
+          <h1 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">إدارة المستخدمين</h1>
+        </div>
+        <span class="px-gutter-md py-gutter-xs rounded-full bg-primary-container text-on-primary-container font-label text-label-md tabular-nums shrink-0">
+          <span data-design-text-token="label-md">24 حساب</span>
+        </span>
+      </div>
+
+      <!-- Search Bar -->
+      <div class="flex items-center gap-gutter-sm bg-surface-container-lowest rounded-md px-gutter-lg py-gutter-md shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low">
+        <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">search</span>
+        <input type="search" id="user-search" placeholder="ابحث بالاسم أو رقم الجوال..." aria-label="ابحث بالاسم أو رقم الجوال" class="w-full bg-transparent border-0 p-0 text-body-md font-body text-on-surface placeholder:text-outline focus:ring-0">
+      </div>
+
+      <!-- Role Filter Chips -->
+      <div class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar py-gutter-xs" role="group" aria-label="تصفية حسب الدور">
+        <button type="button" data-role-filter="all" aria-pressed="true" class="role-chip shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-label text-label-md">
+          <span data-design-text-token="label-md">الكل</span>
+        </button>
+        <button type="button" data-role-filter="client" aria-pressed="false" class="role-chip shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-label text-label-md">
+          <span data-design-text-token="label-md">العملاء</span>
+        </button>
+        <button type="button" data-role-filter="staff" aria-pressed="false" class="role-chip shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-label text-label-md">
+          <span data-design-text-token="label-md">الموظفون</span>
+        </button>
+        <button type="button" data-role-filter="admin" aria-pressed="false" class="role-chip shrink-0 px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface-variant border border-outline-variant font-label text-label-md">
+          <span data-design-text-token="label-md">المديرون</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Users List -->
+    <main class="px-page-margin flex flex-col gap-gutter-md">
+
+      <!-- User 1: أحمد العتيبي (موظف) -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-role="staff" data-search="أحمد العتيبي 0501123400" class="user-card bg-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <span class="w-11 h-11 rounded-full bg-secondary-container text-on-secondary-container font-headline text-title-md flex items-center justify-center shrink-0">أع</span>
+            <div class="flex flex-col min-w-0">
+              <h2 class="font-title text-title-md text-primary" data-design-text-token="title-md">أحمد العتيبي</h2>
+              <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" dir="ltr" data-design-text-token="mono-md">+966 50 112 3400</span>
+            </div>
+          </div>
+
+          <button type="button" aria-pressed="true" class="active-toggle inline-flex items-center gap-1 px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md shrink-0">
+            <span class="w-2 h-2 rounded-full bg-success"></span>
+            <span class="toggle-label" data-design-text-token="label-md">نشط</span>
+          </button>
+        </div>
+
+        <div class="pt-gutter-sm border-t border-surface-container-low flex items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">صلاحية الحساب</span>
+          <select aria-label="تغيير دور أحمد العتيبي" class="rounded-full border-0 bg-primary px-gutter-lg py-1 font-label text-label-md text-on-primary focus:ring-2 focus:ring-secondary">
+            <option value="client">عميل</option>
+            <option value="staff" selected>موظف</option>
+          </select>
+        </div>
+      </article>
+
+      <!-- User 2: سارة المنصور (عميل) -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-role="client" data-search="سارة المنصور 0554128890" class="user-card bg-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <span class="w-11 h-11 rounded-full bg-accent-container text-on-accent-container font-headline text-title-md flex items-center justify-center shrink-0">س</span>
+            <div class="flex flex-col min-w-0">
+              <h2 class="font-title text-title-md text-primary" data-design-text-token="title-md">سارة المنصور</h2>
+              <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" dir="ltr" data-design-text-token="mono-md">+966 55 412 8890</span>
+            </div>
+          </div>
+
+          <button type="button" aria-pressed="true" class="active-toggle inline-flex items-center gap-1 px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md shrink-0">
+            <span class="w-2 h-2 rounded-full bg-success"></span>
+            <span class="toggle-label" data-design-text-token="label-md">نشط</span>
+          </button>
+        </div>
+
+        <div class="pt-gutter-sm border-t border-surface-container-low flex items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">صلاحية الحساب</span>
+          <select aria-label="تغيير دور سارة المنصور" class="rounded-full border-0 bg-primary px-gutter-lg py-1 font-label text-label-md text-on-primary focus:ring-2 focus:ring-secondary">
+            <option value="client" selected>عميل</option>
+            <option value="staff">موظف</option>
+          </select>
+        </div>
+      </article>
+
+      <!-- User 3: ريم الدوسري (مدير) -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-role="admin" data-search="ريم الدوسري 0548901234" class="user-card bg-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <span class="w-11 h-11 rounded-full bg-primary text-on-primary font-headline text-title-md flex items-center justify-center shrink-0">ر</span>
+            <div class="flex flex-col min-w-0">
+              <h2 class="font-title text-title-md text-primary" data-design-text-token="title-md">ريم الدوسري</h2>
+              <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" dir="ltr" data-design-text-token="mono-md">+966 54 890 1234</span>
+            </div>
+          </div>
+
+          <button type="button" aria-pressed="true" class="active-toggle inline-flex items-center gap-1 px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md shrink-0">
+            <span class="w-2 h-2 rounded-full bg-success"></span>
+            <span class="toggle-label" data-design-text-token="label-md">نشط</span>
+          </button>
+        </div>
+
+        <div class="pt-gutter-sm border-t border-surface-container-low flex items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">صلاحية الحساب</span>
+          <span aria-label="دور ريم الدوسري: مدير" class="rounded-full bg-primary px-gutter-lg py-1 font-label text-label-md text-on-primary">مدير (لا يمكن تغييره)</span>
+        </div>
+      </article>
+
+      <!-- User 4: فهد العتيبي (عميل - معطل) -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-role="client" data-search="فهد العتيبي 0563217788" class="user-card bg-surface-container-lowest rounded-lg p-gutter-lg shadow-[0_8px_24px_-4px_rgba(15,41,66,0.06)] border border-surface-container-low flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <span class="w-11 h-11 rounded-full bg-surface-container text-on-surface-variant font-headline text-title-md flex items-center justify-center shrink-0">ف</span>
+            <div class="flex flex-col min-w-0">
+              <h2 class="font-title text-title-md text-primary" data-design-text-token="title-md">فهد العتيبي</h2>
+              <span class="font-mono text-mono-md text-on-surface-variant tabular-nums" dir="ltr" data-design-text-token="mono-md">+966 56 321 7788</span>
+            </div>
+          </div>
+
+          <button type="button" aria-pressed="false" class="active-toggle inline-flex items-center gap-1 px-gutter-md py-gutter-xs rounded-full bg-error-container text-on-error-container font-label text-label-md shrink-0">
+            <span class="w-2 h-2 rounded-full bg-error"></span>
+            <span class="toggle-label" data-design-text-token="label-md">معطل</span>
+          </button>
+        </div>
+
+        <div class="pt-gutter-sm border-t border-surface-container-low flex items-center justify-between gap-gutter-md">
+          <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">صلاحية الحساب</span>
+          <select aria-label="تغيير دور فهد العتيبي" class="rounded-full border-0 bg-primary px-gutter-lg py-1 font-label text-label-md text-on-primary focus:ring-2 focus:ring-secondary">
+            <option value="client" selected>عميل</option>
+            <option value="staff">موظف</option>
+          </select>
+        </div>
+      </article>
+
+    </main>
+
+  </div>
+
+  <script>
+    const userSearch = document.getElementById('user-search');
+    const roleChips = document.querySelectorAll('.role-chip');
+    const userCards = document.querySelectorAll('.user-card');
+    let currentRole = 'all';
+
+    function filterUsers() {
+      const q = userSearch.value.trim();
+      userCards.forEach((card) => {
+        const matchesRole = currentRole === 'all' || card.dataset.role === currentRole;
+        const matchesQuery = !q || card.dataset.search.includes(q);
+        if (matchesRole && matchesQuery) {
+          card.removeAttribute('hidden');
+        } else {
+          card.setAttribute('hidden', '');
+        }
+      });
+    }
+
+    userSearch.addEventListener('input', filterUsers);
+
+    roleChips.forEach((chip) => {
+      chip.addEventListener('click', () => {
+        currentRole = chip.dataset.roleFilter;
+        roleChips.forEach((c) => {
+          c.setAttribute('aria-pressed', 'false');
+          c.classList.remove('bg-primary', 'text-on-primary');
+          c.classList.add('bg-surface-container-lowest', 'text-on-surface-variant', 'border', 'border-outline-variant');
+        });
+        chip.setAttribute('aria-pressed', 'true');
+        chip.classList.add('bg-primary', 'text-on-primary');
+        chip.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant', 'border', 'border-outline-variant');
+        filterUsers();
+      });
+    });
+
+    document.querySelectorAll('.active-toggle').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const isActive = btn.getAttribute('aria-pressed') === 'true';
+        btn.setAttribute('aria-pressed', String(!isActive));
+        const dot = btn.querySelector('span:first-child');
+        const label = btn.querySelector('.toggle-label');
+        if (isActive) {
+          btn.className = 'active-toggle inline-flex items-center gap-1 px-gutter-md py-gutter-xs rounded-full bg-error-container text-on-error-container font-label text-label-md shrink-0';
+          dot.className = 'w-2 h-2 rounded-full bg-error';
+          label.textContent = 'معطل';
+        } else {
+          btn.className = 'active-toggle inline-flex items-center gap-1 px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md shrink-0';
+          dot.className = 'w-2 h-2 rounded-full bg-success';
+          label.textContent = 'نشط';
+        }
+      });
+    });
+  </script>
+
+
+</body></html>
